@@ -296,7 +296,8 @@ ones are `frontend-design` (Anthropic, Apache-2.0) and `animate`, `review-animat
 `gke-workload-identity`, `gke-productionize`, `gke-manifest-generation` and
 `cloud-sql-basics` (Google, Apache-2.0), `helm-chart-scaffolding` and
 `openapi-spec-generation` (Seth Hobson, MIT), `springboot-security` (Affaan Mustafa, MIT),
-`spring-boot` and `java-modern` (Piotr Minkowski, Apache-2.0), all in `dev-standards`.
+`spring-boot` and `java-modern` (Piotr Minkowski, Apache-2.0), all in `dev-standards`; and
+`c4-architecture` (Leonardo Flores, MIT) in `analysis-architecture`.
 
 - **Text only.** Read the upstream files through the GitHub API at a fixed commit
   (`gh api repos/<owner>/<repo>/contents/<path>?ref=<sha>`), never by cloning, installing
