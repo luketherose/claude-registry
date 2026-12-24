@@ -748,5 +748,15 @@
     "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
     "recheck": "2027-03-31",
     "published_ref": ""
+  },
+  {
+    "capability": "status-update-sintetico",
+    "kind": "skill",
+    "source": "claude",
+    "status": "mirrored",
+    "reason": "",
+    "source_sha": "0ae95fbb03ea84640147632f3c43c3fb29f79a82",
+    "recheck": "2026-12-31",
+    "published_ref": ""
   }
 ]
