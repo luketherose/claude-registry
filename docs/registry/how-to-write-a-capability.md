@@ -292,7 +292,11 @@ constant in a comment. A timeout of 47 with no explanation is a bug waiting to h
 
 A skill may be copied from an outside repository when its license allows it. The first
 ones are `frontend-design` (Anthropic, Apache-2.0) and `animate`, `review-animations`,
-`remove-animations` and `apple-design` (Emil Kowalski, MIT), all in `dev-standards`, and
+`remove-animations` and `apple-design` (Emil Kowalski, MIT); then `gke-workload-security`,
+`gke-workload-identity`, `gke-productionize`, `gke-manifest-generation` and
+`cloud-sql-basics` (Google, Apache-2.0), `helm-chart-scaffolding` and
+`openapi-spec-generation` (Seth Hobson, MIT), `springboot-security` (Affaan Mustafa, MIT),
+`spring-boot` and `java-modern` (Piotr Minkowski, Apache-2.0), all in `dev-standards`; and
 `c4-architecture` (Leonardo Flores, MIT) in `analysis-architecture`.
 
 - **Text only.** Read the upstream files through the GitHub API at a fixed commit
@@ -317,7 +321,12 @@ ones are `frontend-design` (Anthropic, Apache-2.0) and `animate`, `review-animat
   and `triggers.json` is written first, with a negative for each of them, as for any skill.
 - **Project rules stay in the project.** A constraint that belongs to one product (a CSP,
   a test-id contract, a font policy) goes into that product's repository, not into the
-  copied skill.
+  copied skill. A rule that holds for every project of one client platform, such as using
+  the UniCredit UCX scaffolds (Helm chart, Apigee proxy) as generated, may go into the
+  skill as a named section, stated as a rule and with no scaffold content copied.
+- **House rules win over upstream content.** Where the upstream text contradicts a
+  registry standard (Flyway where `java-spring-standards` mandates Liquibase), the copied
+  skill is changed to the house rule and the change is listed in `## Source`.
 - **An update** is a new fetch at a new commit, a diff against the commit recorded in
   `## Source`, the same changes applied again, and a plugin version bump. Never track a
   moving branch.

@@ -1,0 +1,52 @@
+[
+  {
+    "query": "Does this internal adapter need an Apigee proxy if only our own services call it?",
+    "should_trigger": true,
+    "description": "Whether an internally called adapter needs a gateway proxy"
+  },
+  {
+    "query": "Progetta il proxy Apigee per le API chiamate dal front end: autenticazione, quota, CORS, errori",
+    "should_trigger": true,
+    "description": "Gateway proxy for front-end APIs with auth, quota, CORS and errors"
+  },
+  {
+    "query": "Which API products and developer apps should we create for the front end and the two partner systems?",
+    "should_trigger": true,
+    "description": "API products and apps for a front end and two partners"
+  },
+  {
+    "query": "Expose the order service to the company's other applications through the API gateway",
+    "should_trigger": true,
+    "description": "Exposing a service to other applications through the gateway"
+  },
+  {
+    "query": "Il proxy generato dallo scaffold del cliente ha una policy che non mi convince, la sistemo?",
+    "should_trigger": true,
+    "description": "Changing a policy in a client-scaffolded proxy"
+  },
+  {
+    "query": "Write the OpenAPI 3.1 spec for the order endpoints",
+    "should_trigger": false,
+    "description": "OpenAPI document for the order endpoints"
+  },
+  {
+    "query": "Rivedi naming degli URL e codici di stato delle nostre API REST",
+    "should_trigger": false,
+    "description": "URL naming and status codes of the REST APIs"
+  },
+  {
+    "query": "Configure the Kubernetes ingress with the TLS secret the platform team provides",
+    "should_trigger": false,
+    "description": "Ingress with a platform-provided TLS secret"
+  },
+  {
+    "query": "Validate the user's JWT inside the Spring Boot service and check roles per endpoint",
+    "should_trigger": false,
+    "description": "Token validation and per-endpoint roles inside the service"
+  },
+  {
+    "query": "Set up mTLS between services with the service mesh",
+    "should_trigger": false,
+    "description": "Service-to-service mTLS through a mesh"
+  }
+]

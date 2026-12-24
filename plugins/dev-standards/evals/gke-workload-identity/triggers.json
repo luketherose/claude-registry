@@ -1,0 +1,52 @@
+[
+  {
+    "query": "Our pod reads from Cloud Storage with a JSON key mounted as a secret; move it to keyless access on GKE",
+    "should_trigger": true,
+    "description": "Replacing a mounted service account key with keyless access on GKE"
+  },
+  {
+    "query": "Come lego il service account Kubernetes del mio namespace a un service account Google per chiamare Pub/Sub?",
+    "should_trigger": true,
+    "description": "Kubernetes to Google service account binding for Pub/Sub calls"
+  },
+  {
+    "query": "Set up Workload Identity Federation for GKE on this cluster and grant the app access to Secret Manager",
+    "should_trigger": true,
+    "description": "Workload identity setup on a cluster and Secret Manager access for the app"
+  },
+  {
+    "query": "The app gets 403 from the metadata server when it asks for a token on GKE, what is missing?",
+    "should_trigger": true,
+    "description": "Token request from the GKE metadata server failing with 403"
+  },
+  {
+    "query": "Give the workload a principal identifier in IAM directly, without a Google service account",
+    "should_trigger": true,
+    "description": "Direct IAM grant to a Kubernetes workload principal"
+  },
+  {
+    "query": "Metti una NetworkPolicy che blocca tutto l'egress tranne il DNS",
+    "should_trigger": false,
+    "description": "Network policy denying all egress except DNS"
+  },
+  {
+    "query": "Create a Cloud SQL for PostgreSQL instance with private IP and automated backups",
+    "should_trigger": false,
+    "description": "New managed PostgreSQL instance with private IP and backups"
+  },
+  {
+    "query": "Review this GKE deployment for production readiness: probes, PDB, resources",
+    "should_trigger": false,
+    "description": "Production readiness review of a GKE deployment"
+  },
+  {
+    "query": "Configura l'autenticazione OAuth2 resource server nel servizio Spring",
+    "should_trigger": false,
+    "description": "OAuth2 resource server in a Spring service"
+  },
+  {
+    "query": "Which API key does the browser app use to call the gateway?",
+    "should_trigger": false,
+    "description": "API key for a browser app calling a gateway"
+  }
+]

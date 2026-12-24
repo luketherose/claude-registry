@@ -16,12 +16,12 @@ the front matter above. The authoritative source is the tree itself, under
 | Plugin | Version | Agents | Skills |
 |---|---|---:|---:|
 | [`replatforming`](#replatforming) | 1.0.0 | 58 | 4 |
-| [`dev-standards`](#dev-standards) | 1.0.0 | 12 | 29 |
+| [`dev-standards`](#dev-standards) | 1.3.0 | 12 | 46 |
 | [`deliberation`](#deliberation) | 1.0.0 | 7 | 0 |
 | [`docs-branding`](#docs-branding) | 1.0.0 | 4 | 7 |
 | [`analysis-architecture`](#analysis-architecture) | 1.0.0 | 5 | 3 |
 | [`caveman`](#caveman) | 1.0.0 | 0 | 3 |
-| **Total** | | **86** | **46** |
+| **Total** | | **86** | **63** |
 
 ## How to read this page
 
@@ -168,8 +168,9 @@ their own descriptions still refer to Phase 5.
 ```
 
 Production code standards, developer agents and test authoring across nine languages,
-plus REST API design, bug diagnosis, and visual design and motion for own-brand
-interfaces. This is the day-to-day plugin. It ships
+plus REST API design, OpenAPI specs, Apigee proxies, GKE deployment (manifests, Helm,
+workload security and identity, Cloud SQL), micro frontends with Module Federation, bug
+diagnosis, and visual design and motion for own-brand interfaces. This is the day-to-day plugin. It ships
 `plugins/dev-standards/.mcp.json`, wiring the Playwright MCP server used by
 `browser-automation`.
 
@@ -195,10 +196,13 @@ interfaces. This is the day-to-day plugin. It ships
 | Skill | Provides |
 |---|---|
 | `java-spring-standards` | The canonical Java and Spring Boot standards: package structure, layering, error handling, observability |
-| `java-expert` | Java 17+ language features outside the Spring layer: records, sealed classes, streams, concurrency |
-| `spring-expert` | Spring Boot 3.x configuration and runtime: dependency injection, profiles, security, test slices |
+| `java-expert` | Core Java outside the Spring layer, Java 25 target and 17 minimum: records, sealed classes, streams, Optional, concurrency, Lombok, document generation |
+| `spring-expert` | Spring Boot 4 (and 3.x) configuration and runtime: dependency injection, profiles, security, HTTP clients, test slices |
 | `spring-architecture` | Layering of a Spring module: controller, service, repository and entity boundaries, DTOs, validation |
 | `spring-data-jpa` | JPA and Hibernate inside Spring: entity design, fetch strategies, N+1 resolution, transactions |
+| `spring-boot` | Spring Boot 4 building blocks: web, data with Liquibase, security, testing with Testcontainers, observability, Kubernetes, hexagonal packaging, Boot 3 to 4 migration. Adapted from Piotr Minkowski (Apache-2.0) |
+| `java-modern` | Which Java 21 to 25 feature to use where: records, sealed types and pattern matching, virtual threads and pinning, scoped values, gatherers. Adapted from Piotr Minkowski (Apache-2.0) |
+| `springboot-security` | Security review of a Spring Boot service: authentication, authorization, validation, secrets, headers, CORS, rate limiting, dependency CVEs, release checklist. Adapted from Affaan Mustafa (MIT) |
 | `backend-orchestrator` | Coordination when a backend task spans more than one Java or Spring layer |
 | `postgresql-expert` | PostgreSQL: table design, SQL review, index selection, query tuning, Liquibase migrations |
 | `python-expert` | Python outside Streamlit: type hints, Pydantic v2, pytest, structured logging, dependency management |
@@ -224,10 +228,19 @@ interfaces. This is the day-to-day plugin. It ships
 | `unicredit-design-system` | The UniCredit design system, for engagements with that end client |
 | `frontend-orchestrator` | Coordination when a frontend task spans routing, state, styling and API access at once |
 | `rest-api-standards` | The canonical REST design standards: resources, methods, status codes, versioning, RFC 7807, OpenAPI 3.1 |
+| `openapi-spec-generation` | Writing, generating and validating OpenAPI 3.1 specs, design-first or code-first. Adapted from Seth Hobson (MIT) |
+| `apigee-proxy` | Apigee X exposure: which APIs get a proxy, base paths, policy chain, API products and apps, delivery as code, the UniCredit UCX scaffold rule |
+| `module-federation` | Micro frontends on Module Federation 2.0: runtime remotes, shared component library, React singletons, versioned remote URLs, failure handling |
 | `testing-standards` | The canonical testing standards: taxonomy, naming, Arrange-Act-Assert, framework templates |
 | `refactoring-expert` | Structural improvement without behaviour change: SOLID, cohesion and coupling, testability |
 | `dependency-resolver` | Dependency conflicts: incompatible peers, transitive clashes, breaking upgrades, deprecated APIs |
 | `browser-automation` | Driving a real browser through the Playwright MCP server: navigation, screenshots, forms, end-to-end runs |
+| `gke-manifest-generation` | Kubernetes manifests for GKE: workloads, services, Gateway API, network policy, probes and resources. Adapted from Google (Apache-2.0) |
+| `gke-productionize` | Production readiness review of a GKE workload, area by area, reporting rather than changing client scaffold charts. Adapted from Google (Apache-2.0) |
+| `gke-workload-security` | GKE cluster and workload hardening: security context, network policy, Workload Identity, secrets, cluster settings audit. Adapted from Google (Apache-2.0) |
+| `gke-workload-identity` | Keyless access from GKE workloads to Google Cloud APIs through Workload Identity Federation. Adapted from Google (Apache-2.0) |
+| `cloud-sql-basics` | Cloud SQL instances, connections from GKE, IAM authentication, backups and disaster recovery, infrastructure as code. Adapted from Google (Apache-2.0) |
+| `helm-chart-scaffolding` | Helm charts: structure, templates, values, dependencies, hooks, and the rule that UniCredit UCX scaffold charts stay as generated. Adapted from Seth Hobson (MIT) |
 
 ---
 

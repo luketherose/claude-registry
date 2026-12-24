@@ -1,0 +1,52 @@
+[
+  {
+    "query": "Create a Helm chart for this Spring Boot service with Deployment, Service, Ingress and values per environment",
+    "should_trigger": true,
+    "description": "New chart for a service with per-environment values"
+  },
+  {
+    "query": "Come organizzo values.yaml e gli helper _helpers.tpl in un chart Helm?",
+    "should_trigger": true,
+    "description": "Layout of values and template helpers in a chart"
+  },
+  {
+    "query": "Add a dependency on the bitnami postgresql chart to our umbrella chart",
+    "should_trigger": true,
+    "description": "Chart dependency in an umbrella chart"
+  },
+  {
+    "query": "We work with the client's scaffold Helm chart: which parts can I change and which must stay as generated?",
+    "should_trigger": true,
+    "description": "What may change in a client scaffold chart"
+  },
+  {
+    "query": "Aggiungi un hook di pre-upgrade al chart per lanciare le migrazioni del database",
+    "should_trigger": true,
+    "description": "Pre-upgrade hook in a chart to run database migrations"
+  },
+  {
+    "query": "Write plain Kubernetes YAML for this service, no templating",
+    "should_trigger": false,
+    "description": "Plain manifests with no templating"
+  },
+  {
+    "query": "Is the deployment ready for production on GKE?",
+    "should_trigger": false,
+    "description": "Production readiness of a deployment on GKE"
+  },
+  {
+    "query": "Configura le overlay Kustomize per dev e prod",
+    "should_trigger": false,
+    "description": "Kustomize overlays per environment"
+  },
+  {
+    "query": "Il proxy del gateway deve validare il JWT dell'utente",
+    "should_trigger": false,
+    "description": "Gateway proxy validating the user's token"
+  },
+  {
+    "query": "Set up the pipeline that builds the image and pushes it to Artifact Registry",
+    "should_trigger": false,
+    "description": "Image build and push pipeline"
+  }
+]
