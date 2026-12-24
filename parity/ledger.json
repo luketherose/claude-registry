@@ -25,8 +25,8 @@
     "source": "claude-registry",
     "status": "diverged",
     "reason": "Ported to the Gemini extension with the tool-name and frontmatter substitutions applied, but the worked example it pointed at (examples/developer-java-example.md, addressed through the Claude Code plugin-root variable) was not carried over: a Gemini extension has no convention for an agent-adjacent reference file, and ${extensionPath} is substituted only in gemini-extension.json and hooks/hooks.json, never in an agent body. The pointer was dropped rather than left aimed at a path that does not resolve, so the Gemini copy gives no worked example of the expected breadth of a change. Close by porting the example as a skill.",
-    "source_sha": "d2ec2966a8c08f14e6bb9eae1414e14ee545f974",
-    "recheck": "2026-12-10",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
     "published_ref": ""
   },
   {
@@ -245,8 +245,8 @@
     "source": "claude",
     "status": "mirrored",
     "reason": "",
-    "source_sha": "dcf474ff9c61509f36c94658ec990799ac0b7e8e",
-    "recheck": "2026-12-10",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
     "published_ref": ""
   },
   {
@@ -255,8 +255,8 @@
     "source": "claude",
     "status": "mirrored",
     "reason": "",
-    "source_sha": "6d0cadd34b481bda1c9e69389af15fd8c8ced7eb",
-    "recheck": "2026-12-10",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
     "published_ref": ""
   },
   {
@@ -375,8 +375,8 @@
     "source": "claude",
     "status": "mirrored",
     "reason": "",
-    "source_sha": "d2ec2966a8c08f14e6bb9eae1414e14ee545f974",
-    "recheck": "2026-12-10",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
     "published_ref": ""
   },
   {
@@ -607,6 +607,126 @@
     "reason": "",
     "source_sha": "98d9ad640f1991f0650ef85bc04c9709b7c80291",
     "recheck": "2026-12-31",
+    "published_ref": ""
+  },
+  {
+    "capability": "gke-workload-security",
+    "kind": "skill",
+    "source": "claude",
+    "status": "mirrored",
+    "reason": "",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
+    "published_ref": ""
+  },
+  {
+    "capability": "gke-workload-identity",
+    "kind": "skill",
+    "source": "claude",
+    "status": "mirrored",
+    "reason": "",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
+    "published_ref": ""
+  },
+  {
+    "capability": "gke-productionize",
+    "kind": "skill",
+    "source": "claude",
+    "status": "mirrored",
+    "reason": "",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
+    "published_ref": ""
+  },
+  {
+    "capability": "gke-manifest-generation",
+    "kind": "skill",
+    "source": "claude",
+    "status": "mirrored",
+    "reason": "",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
+    "published_ref": ""
+  },
+  {
+    "capability": "cloud-sql-basics",
+    "kind": "skill",
+    "source": "claude",
+    "status": "mirrored",
+    "reason": "",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
+    "published_ref": ""
+  },
+  {
+    "capability": "helm-chart-scaffolding",
+    "kind": "skill",
+    "source": "claude",
+    "status": "mirrored",
+    "reason": "",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
+    "published_ref": ""
+  },
+  {
+    "capability": "openapi-spec-generation",
+    "kind": "skill",
+    "source": "claude",
+    "status": "mirrored",
+    "reason": "",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
+    "published_ref": ""
+  },
+  {
+    "capability": "springboot-security",
+    "kind": "skill",
+    "source": "claude",
+    "status": "mirrored",
+    "reason": "",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
+    "published_ref": ""
+  },
+  {
+    "capability": "spring-boot",
+    "kind": "skill",
+    "source": "claude",
+    "status": "mirrored",
+    "reason": "",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
+    "published_ref": ""
+  },
+  {
+    "capability": "java-modern",
+    "kind": "skill",
+    "source": "claude",
+    "status": "mirrored",
+    "reason": "",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
+    "published_ref": ""
+  },
+  {
+    "capability": "module-federation",
+    "kind": "skill",
+    "source": "claude",
+    "status": "mirrored",
+    "reason": "",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
+    "published_ref": ""
+  },
+  {
+    "capability": "apigee-proxy",
+    "kind": "skill",
+    "source": "claude",
+    "status": "mirrored",
+    "reason": "",
+    "source_sha": "8562cffb1039f991d6c96e587536b2721a55d9d6",
+    "recheck": "2027-03-31",
     "published_ref": ""
   }
 ]
