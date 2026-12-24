@@ -1,23 +1,26 @@
 ---
 name: java-expert
-description: "This skill should be used when working with Java 17+ language features outside the Spring layer: records, sealed classes, Optional, Stream API, Lombok, concurrency (CompletableFuture, virtual threads), custom exception hierarchies, SLF4J logging conventions, and document generation (Apache POI, iText). Trigger phrases: \"Java records\", \"sealed class\", \"Optional best practice\", \"Stream API\", \"POI\", \"iText\". Do not use for Spring Boot configuration (use spring-expert), JPA (use spring-data-jpa), or layered architecture (use spring-architecture)."
+description: "This skill should be used when working with Java language features (target Java 25, minimum 17) outside the Spring layer: records, sealed classes, Optional, Stream API, Lombok, concurrency (CompletableFuture, virtual threads), custom exception hierarchies, SLF4J logging conventions, and document generation (Apache POI, iText). Trigger phrases: \"Java records\", \"sealed class\", \"Optional best practice\", \"Stream API\", \"POI\", \"iText\". Do not use for Spring Boot configuration (use spring-expert), JPA (use spring-data-jpa), or layered architecture (use spring-architecture)."
 ---
 
 # Java Expert
 
 Apply these core Java conventions when writing or reviewing the backend of an enterprise Spring Boot application.
 
-**Scope**: pure core Java (Java 17+, OOP, clean code, Lombok, concurrency, collections, idiomatic patterns, document generation). For Spring Boot → `spring-expert`. For JPA/Hibernate → `spring-data-jpa`. For layered architecture → `spring-architecture`.
+**Scope**: pure core Java (Java 25 target, Java 17 minimum, OOP, clean code, Lombok, concurrency, collections, idiomatic patterns, document generation). For Spring Boot → `spring-expert`. For JPA/Hibernate → `spring-data-jpa`. For layered architecture → `spring-architecture`. For choosing among the Java 21 to 25 features (virtual threads and pinning, scoped values, unnamed variables, stream gatherers, flexible constructor bodies) → `java-modern`.
 
 ## Reference stack
 
-- Java 17 LTS, Maven
-- Lombok 1.18.x, Jackson 2.x, Logback + SLF4J
+- Java 25 LTS (Java 17 is the minimum Spring Boot 4 accepts), Maven
+- Lombok 1.18.x in a release that supports the target JDK, Logback + SLF4J
+- Jackson 3 (`tools.jackson.databind`) on Spring Boot 4; Jackson 2.x (`com.fasterxml.jackson.databind`) on Boot 3
 - Apache POI (Excel/Word/PowerPoint), iText 7 (PDF)
 
 ---
 
-## Java 17: features to use actively
+## Java 17 to 21: features to use actively
+
+The features added from Java 21 to 25, and when to prefer each, are in `java-modern`.
 
 ### Records for immutable DTOs
 

@@ -1,20 +1,20 @@
 ---
 name: spring-expert
-description: "This skill should be used when working with Spring Boot 3.x configuration and runtime concerns: IoC/DI, auto-configuration, profiles, @ConfigurationProperties, WebClient for external APIs, Spring Security 6 with JWT, MockMvc and @WebMvcTest/@SpringBootTest test patterns. Trigger phrases: \"Spring Boot config\", \"@ConfigurationProperties\", \"WebClient\", \"Spring Security JWT\", \"MockMvc test\". Do not use for layering decisions (use spring-architecture) or JPA (use spring-data-jpa)."
+description: "This skill should be used when working with Spring Boot 4 (or 3.x) configuration and runtime concerns: IoC/DI, auto-configuration, profiles, @ConfigurationProperties, RestClient and WebClient for external APIs, Spring Security 7 with JWT, MockMvc and @WebMvcTest/@SpringBootTest test patterns. Trigger phrases: \"Spring Boot config\", \"@ConfigurationProperties\", \"WebClient\", \"Spring Security JWT\", \"MockMvc test\". Do not use for layering decisions (use spring-architecture) or JPA (use spring-data-jpa)."
 ---
 
 # Spring Expert
 
 Apply these Spring conventions when configuring or reviewing the backend of an enterprise Spring Boot application.
 
-**Scope**: Spring Core, Spring Boot, Spring Security, WebClient, configuration, testing. For JPA/Hibernate → `spring-data-jpa`. For layered architecture → `spring-architecture`. For core Java → `java-expert`.
+**Scope**: Spring Core, Spring Boot, Spring Security, HTTP clients, configuration, testing. For JPA/Hibernate → `spring-data-jpa`. For layered architecture → `spring-architecture`. For core Java → `java-expert`. For Boot 4 starter names, renamed packages and the Boot 3 to 4 migration → `spring-boot`.
 
 ## Reference stack
 
-- Spring Boot 3.2.x / Spring Framework 6.x
-- Spring Security 6.x (declarative Security Filter Chain)
-- Spring WebFlux: WebClient only (not reactive server)
-- Spring Validation (Jakarta Bean Validation 3.x)
+- Spring Boot 4.0.x / Spring Framework 7.x (Boot 3.5 / Framework 6.2 for projects not yet migrated)
+- Spring Security 7.x (declarative Security Filter Chain)
+- HTTP clients: `RestClient` for blocking calls from Spring MVC services; `WebClient` only where the service already uses WebFlux or streams (not reactive server)
+- Spring Validation (Jakarta Bean Validation 3.1)
 - JJWT (io.jsonwebtoken) for JWT signing/verification
 
 ---
@@ -112,12 +112,17 @@ management:
 - [ ] Profiles: `dev` → H2 + `show-sql=true`, `prod` → PostgreSQL + `ddl-auto=validate`
 - [ ] Security: STATELESS, CSRF disabled, JWT filter registered before `UsernamePasswordAuthenticationFilter`
 - [ ] Password: `BCryptPasswordEncoder(12)`, never SHA-256
-- [ ] WebClient: timeout configured, retry on 5xx only, explicit fallback on error
+- [ ] HTTP client (`RestClient` or `WebClient`): timeout configured, retry on 5xx only, explicit fallback on error
 - [ ] `@Transactional` only on `public` service methods, never on the controller
 - [ ] Tests: Mockito unit (fast) + `@WebMvcTest` for controllers + `@SpringBootTest` + H2 for integration
 - [ ] Actuator: exposes only `health`, `info`, `metrics`, not `/env` in production
 
 ## Detailed references
+
+The references were written for Spring Boot 3.x and Spring Security 6. The filter chain
+and JWT setup carry over to Security 7; for the Boot 4 API changes (`@MockitoBean`,
+Jackson 3, `RestClientSsl`) follow `spring-boot`, and for a security review use
+`springboot-security`.
 
 - **Spring Security 6 with JWT: full configuration and filter chain**: see [references/security-jwt.md](references/security-jwt.md)
 - **Testing patterns: MockMvc, @WebMvcTest, @SpringBootTest, Testcontainers**: see [references/testing-patterns.md](references/testing-patterns.md)

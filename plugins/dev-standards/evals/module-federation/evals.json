@@ -1,0 +1,37 @@
+[
+  {
+    "agent": "module-federation",
+    "query": "Questa è la config webpack della shell e di un remote. In console vedo 'Invalid hook call' quando il remote monta il suo componente. Cosa non va e come lo sistemo?",
+    "files": [
+      "fixtures/webpack.config.shell.js",
+      "fixtures/webpack.config.remote.js"
+    ],
+    "expected_behavior": [
+      "Identifies that react and react-dom are not shared as singletons in both containers, so the page loads two copies of React",
+      "Points out the different React major versions declared by host and remote and asks to align every app on the highest one",
+      "Gives a corrected shared block with singleton true and requiredVersion read from package.json",
+      "Does not recommend eager true as the fix"
+    ]
+  },
+  {
+    "agent": "module-federation",
+    "query": "We have one micro frontend today and will add more. Design the shared component library and how the shell finds the remotes in dev, test and prod without rebuilding.",
+    "files": [],
+    "expected_behavior": [
+      "Proposes the shared component library as a remote that exposes each component under a stable name",
+      "Has the shell register remotes at runtime from per-environment configuration served with it, with no remote URL in the bundle",
+      "Puts the major version in the remote URL path and points entries at mf-manifest.json",
+      "Covers failure handling with an error boundary and fallback around each remote mount point"
+    ]
+  },
+  {
+    "agent": "module-federation",
+    "query": "After moving to federation the app fails at startup with 'Shared module is not available for eager consumption'. Fix it.",
+    "files": [],
+    "expected_behavior": [
+      "Explains that the entry reaches shared modules synchronously",
+      "Moves the entry contents into a bootstrap file and loads it with a dynamic import",
+      "Mentions eager true only as a narrow alternative and states its download cost"
+    ]
+  }
+]

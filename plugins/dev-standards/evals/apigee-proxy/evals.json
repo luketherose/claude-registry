@@ -1,0 +1,37 @@
+[
+  {
+    "agent": "apigee-proxy",
+    "query": "Ecco i servizi del progetto con i loro chiamanti. Per quali serve un proxy Apigee?",
+    "files": [
+      "fixtures/services.md"
+    ],
+    "expected_behavior": [
+      "Assigns a proxy only to the APIs called by the front end, other applications or external partners",
+      "Gives no proxy to the warehouse adapter, the invoice service and the workflow API, which only internal services call, and gives one to the carrier callback",
+      "Suggests splitting public and internal operations into separate OpenAPI specs where one service has both",
+      "Justifies each decision by the caller, not by the technology"
+    ]
+  },
+  {
+    "agent": "apigee-proxy",
+    "query": "Design the Apigee X proxy for the API the browser front end calls: authentication, protection of the backend and error format.",
+    "files": [],
+    "expected_behavior": [
+      "Validates the user's token in the proxy and treats the API key only as app identification, since a browser cannot keep a secret",
+      "Includes spike arrest, quota and JSON threat protection, and CORS with explicit origins",
+      "Returns errors as RFC 7807 problem details and strips internal headers",
+      "Uses a target server per environment and keeps host names and secrets out of the bundle"
+    ]
+  },
+  {
+    "agent": "apigee-proxy",
+    "query": "On this UniCredit UCX project the proxy comes from the APIGW_PROXY scaffold. I would like to restructure its flows and add two policies to make it cleaner.",
+    "files": [],
+    "expected_behavior": [
+      "States that on UniCredit UCX projects the scaffold output is used as generated and is not restructured or improved",
+      "Limits changes to the values the scaffold expects",
+      "Proposes reporting any defect to the platform team instead of patching the bundle",
+      "Asks before changing anything whose status as scaffold value or structure is unclear"
+    ]
+  }
+]
