@@ -6,6 +6,54 @@ Format: `[name@version] - YYYY-MM-DD` for releases, `[Unreleased]` for pending c
 
 ## [Unreleased]
 
+### Added (2026-12-24)
+
+**Twelve skills for building a GKE-hosted Spring Boot and micro frontend application, in
+`dev-standards@1.3.0`.** Ten are third-party, copied as text under the "Third-party
+content" rule and each closed by a `## Source` section listing every change; two are our
+own.
+
+- From `google/skills` at `89b3b35` (Apache-2.0): `gke-workload-security`,
+  `gke-workload-identity`, `gke-productionize`, `gke-manifest-generation` and
+  `cloud-sql-basics`. Dropped: the audit script of `gke-workload-security` (replaced by a
+  `gcloud container clusters describe` query and a table of expected values), the
+  `mcp-usage` reference of `cloud-sql-basics` and every pointer to an MCP server, the
+  usage-tag "Attribution" sections, and pointers to upstream skills the registry does not
+  carry (`gke-productionize` section 2 now holds the per-area checks itself).
+- From `wshobson/agents` at `4d7f668` (MIT): `helm-chart-scaffolding` (without
+  `scripts/validate-chart.sh`) and `openapi-spec-generation` (an OpenAPI 3.1 `nullable`
+  example corrected to a type array, a section on which version to target).
+- From `affaan-m/everything-claude-code` at `88e768f` (MIT): `springboot-security`.
+- From `piomin/claude-ai-spring-boot` at `259af58` (Apache-2.0): `spring-boot` (without
+  the AI and UI-contract references) and `java-modern`, as two skills. Flyway is replaced
+  by Liquibase throughout, because `java-spring-standards` and `postgresql-expert` forbid
+  Flyway; the client TLS example uses `RestClientSsl`, since Boot 4 removed
+  `ClientHttpRequestFactories`; `java-modern` targets Java 25 and marks what is still
+  preview there.
+- Our own: `module-federation`, written from the Module Federation 2.0 and webpack
+  documentation (runtime remotes from per-environment configuration, a shared component
+  library exposed as a remote, React and the design system as singletons, remote URLs
+  versioned by major, the async bootstrap boundary, failure handling), and
+  `apigee-proxy` (only APIs called by front ends, other applications or partners get a
+  proxy; policy chain, API products and one app per consumer, delivery as code).
+
+UniCredit UCX rule: on those projects the platform's scaffold Helm chart and the
+APIGW_PROXY, TGS and SFW proxy scaffolds are used as generated, with only their expected
+values filled in and defects reported rather than patched. It is a section of
+`helm-chart-scaffolding` and `apigee-proxy`, with pointers from `gke-manifest-generation`
+and `gke-productionize`; no scaffold content is copied. `how-to-write-a-capability.md`
+now states when a client-platform rule may live in a copied skill, and that house rules
+win over upstream content.
+
+Changed: `java-spring-standards` moves its baseline to Java 25 and Spring Boot 4
+(Framework 7, Jakarta EE 11, Jackson 3, Security 7, `eclipse-temurin:25-jre-alpine`) with
+the Boot 4 starter names, notes the Boot 3.5 equivalents and points to `spring-boot`,
+`java-modern` and `springboot-security`; `spring-expert` and `java-expert` state the same
+versions and point to the new skills; `developer-java` defaults to Spring Boot 4 on Java
+25 and lists the new skills. `triggers.json` was written for all twelve, five positives
+and five near misses each, and `evals.json` with three scenarios for `module-federation`
+and `apigee-proxy`.
+
 ### Added (2026-11-04)
 
 **`apple-design`, in `dev-standards@1.2.0`.** Emil Kowalski's skill on Apple's interface and

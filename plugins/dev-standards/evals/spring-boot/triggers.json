@@ -1,0 +1,52 @@
+[
+  {
+    "query": "Migrate this service from Spring Boot 3.5 to Spring Boot 4: starters, Jackson 3, tests",
+    "should_trigger": true,
+    "description": "Boot 3.5 to 4 migration covering starters, Jackson and tests"
+  },
+  {
+    "query": "In Spring Boot 4 quale starter uso per Spring MVC e quale per Liquibase?",
+    "should_trigger": true,
+    "description": "Starter names for MVC and Liquibase in the new major"
+  },
+  {
+    "query": "Set up Testcontainers with @ServiceConnection for PostgreSQL in the integration tests",
+    "should_trigger": true,
+    "description": "Testcontainers with service connection for PostgreSQL tests"
+  },
+  {
+    "query": "Chiama il servizio esterno con RestClient e una HTTP interface dichiarativa",
+    "should_trigger": true,
+    "description": "External call through RestClient and a declarative HTTP interface"
+  },
+  {
+    "query": "Add an endpoint to the Spring service that returns a paged list with Problem Details on errors",
+    "should_trigger": true,
+    "description": "Paged list endpoint with Problem Details errors"
+  },
+  {
+    "query": "Should this logic live in the controller or in the service layer?",
+    "should_trigger": false,
+    "description": "Placing logic between controller and service"
+  },
+  {
+    "query": "Questo repository JPA fa N+1 query sulla lista degli ordini",
+    "should_trigger": false,
+    "description": "N+1 queries in a JPA repository on a list"
+  },
+  {
+    "query": "Turn on virtual threads and tell me what still pins them",
+    "should_trigger": false,
+    "description": "Virtual threads and what pins them"
+  },
+  {
+    "query": "Do a security review of the service before it goes to production",
+    "should_trigger": false,
+    "description": "Security review of a service before production"
+  },
+  {
+    "query": "Create a Helm chart for the service",
+    "should_trigger": false,
+    "description": "New chart for a service"
+  }
+]

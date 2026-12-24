@@ -1,0 +1,52 @@
+[
+  {
+    "query": "Write the OpenAPI 3.1 spec for the order endpoints: list with paging, detail, create, update status",
+    "should_trigger": true,
+    "description": "OpenAPI 3.1 document for list, detail, create and status update endpoints"
+  },
+  {
+    "query": "Genera la specifica OpenAPI dai controller Spring con springdoc e sistemala",
+    "should_trigger": true,
+    "description": "Spec generated from Spring controllers and cleaned up"
+  },
+  {
+    "query": "How do I express a nullable field in OpenAPI 3.1 now that nullable is gone?",
+    "should_trigger": true,
+    "description": "Nullable fields in OpenAPI 3.1"
+  },
+  {
+    "query": "Lint our OpenAPI file with Spectral and fix the findings",
+    "should_trigger": true,
+    "description": "Linting an OpenAPI file and fixing findings"
+  },
+  {
+    "query": "Scrivimi lo swagger dell'interfaccia che ci aspettiamo dal sistema esterno, da concordare con loro",
+    "should_trigger": true,
+    "description": "Draft API description expected from an external system, to agree with them"
+  },
+  {
+    "query": "Review our URL naming and status codes against REST conventions",
+    "should_trigger": false,
+    "description": "URL naming and status codes checked against REST conventions"
+  },
+  {
+    "query": "Decide which of these APIs go through the API gateway",
+    "should_trigger": false,
+    "description": "Which APIs are exposed through a gateway"
+  },
+  {
+    "query": "Scrivi il controller Spring Boot per l'endpoint POST /orders con validazione",
+    "should_trigger": false,
+    "description": "Spring Boot controller for a create endpoint with validation"
+  },
+  {
+    "query": "Generate the TypeScript types for the front end from our GraphQL schema",
+    "should_trigger": false,
+    "description": "Front-end types from a GraphQL schema"
+  },
+  {
+    "query": "Il gateway deve restituire gli errori come problem+json",
+    "should_trigger": false,
+    "description": "Gateway errors as problem+json"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "query": "Write the Kubernetes Deployment, Service and HPA for this container, with probes and resource requests",
+    "should_trigger": true,
+    "description": "Deployment, Service and autoscaler for a container with probes and resources"
+  },
+  {
+    "query": "Generami i manifest per esporre il servizio con Gateway API e una HTTPRoute",
+    "should_trigger": true,
+    "description": "Gateway API and HTTPRoute manifests to expose a service"
+  },
+  {
+    "query": "I need the YAML for a StatefulSet with a persistent volume claim on GKE",
+    "should_trigger": true,
+    "description": "StatefulSet with a volume claim on GKE"
+  },
+  {
+    "query": "Turn this docker-compose file into Kubernetes manifests for GKE",
+    "should_trigger": true,
+    "description": "Compose file converted into Kubernetes manifests"
+  },
+  {
+    "query": "Scrivi il ConfigMap e il Deployment del front end che serve il bundle statico con nginx",
+    "should_trigger": true,
+    "description": "ConfigMap and Deployment for a static front end served by nginx"
+  },
+  {
+    "query": "Package these manifests as a Helm chart with values per environment",
+    "should_trigger": false,
+    "description": "Manifests packaged into a chart with per-environment values"
+  },
+  {
+    "query": "Il deployment va in OOMKilled ogni notte, aiutami a capire",
+    "should_trigger": false,
+    "description": "Nightly out-of-memory kills of a deployment"
+  },
+  {
+    "query": "Audit the cluster's shielded nodes and binary authorization settings",
+    "should_trigger": false,
+    "description": "Audit of cluster node and image admission settings"
+  },
+  {
+    "query": "Set up the host and remotes so the shell loads the micro frontends at runtime",
+    "should_trigger": false,
+    "description": "Host and remotes setup for runtime-loaded micro frontends"
+  },
+  {
+    "query": "Write the Terraform for a Cloud SQL instance",
+    "should_trigger": false,
+    "description": "Terraform for a managed database instance"
+  }
+]

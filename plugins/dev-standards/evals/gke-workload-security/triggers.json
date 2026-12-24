@@ -1,0 +1,57 @@
+[
+  {
+    "query": "Harden the pods of this GKE deployment: non-root user, read-only root filesystem, no privilege escalation, dropped capabilities",
+    "should_trigger": true,
+    "description": "Pod and container security context hardening on GKE"
+  },
+  {
+    "query": "Mettimi una NetworkPolicy default deny sul namespace e poi apri solo il traffico che serve",
+    "should_trigger": true,
+    "description": "Default-deny network policy on a namespace, then the allowed flows"
+  },
+  {
+    "query": "Before hardening the namespace, check read-only whether the cluster enforces network policy and has Workload Identity on",
+    "should_trigger": true,
+    "description": "Read-only check of cluster settings before namespace hardening"
+  },
+  {
+    "query": "Mount the database password from Secret Manager into the pod through the CSI driver",
+    "should_trigger": true,
+    "description": "Secret Manager secret mounted into a pod through the CSI driver"
+  },
+  {
+    "query": "Applica il Pod Security Standard restricted ai namespace applicativi del cluster",
+    "should_trigger": true,
+    "description": "Restricted pod security standard on application namespaces"
+  },
+  {
+    "query": "Which Kubernetes RBAC roles should the CI service account have in the production namespace, at minimum?",
+    "should_trigger": false,
+    "description": "Least-privilege RBAC for a CI account in a production namespace"
+  },
+  {
+    "query": "Il pod deve leggere da un bucket Cloud Storage senza file di chiave: come lego il service account Kubernetes a quello Google?",
+    "should_trigger": false,
+    "description": "Binding a Kubernetes service account to a Google service account for bucket access"
+  },
+  {
+    "query": "Write the Deployment, Service and HorizontalPodAutoscaler for this container image",
+    "should_trigger": false,
+    "description": "New Deployment, Service and autoscaler manifests for an image"
+  },
+  {
+    "query": "Add JWT authentication to the Spring Boot REST API and protect the admin endpoints",
+    "should_trigger": false,
+    "description": "JWT authentication inside a Spring Boot API"
+  },
+  {
+    "query": "Crea un chart Helm per questo microservizio con values per dev e prod",
+    "should_trigger": false,
+    "description": "New Helm chart with per-environment values"
+  },
+  {
+    "query": "Il pod va in CrashLoopBackOff dopo il deploy, perché?",
+    "should_trigger": false,
+    "description": "Pod crash loop after a deployment"
+  }
+]

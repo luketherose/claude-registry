@@ -1,0 +1,52 @@
+[
+  {
+    "query": "Set up module federation: a shell host that loads the micro frontends as remotes at runtime",
+    "should_trigger": true,
+    "description": "Host shell loading micro frontends as runtime remotes"
+  },
+  {
+    "query": "Come condivido React tra shell e micro frontend senza caricarne due copie?",
+    "should_trigger": true,
+    "description": "One copy of React shared between shell and micro frontends"
+  },
+  {
+    "query": "We want a shared component library consumed by every micro frontend through federation, even if there is only one today",
+    "should_trigger": true,
+    "description": "Shared component library consumed through federation by every micro frontend"
+  },
+  {
+    "query": "Versiona gli URL dei remote così un breaking change non rompe la shell",
+    "should_trigger": true,
+    "description": "Remote URL versioning so a breaking change does not break the shell"
+  },
+  {
+    "query": "Shared module is not available for eager consumption, after adding the remote",
+    "should_trigger": true,
+    "description": "Eager consumption error after adding a remote"
+  },
+  {
+    "query": "Write a custom React hook that debounces the search input",
+    "should_trigger": false,
+    "description": "Debounced search input hook"
+  },
+  {
+    "query": "Lazy load the admin routes in the Angular app with standalone components",
+    "should_trigger": false,
+    "description": "Lazy-loaded routes in an Angular app"
+  },
+  {
+    "query": "Configura i design token e il tema scuro del design system",
+    "should_trigger": false,
+    "description": "Design tokens and dark theme"
+  },
+  {
+    "query": "Scrivi il Deployment che serve il bundle statico del front end con nginx",
+    "should_trigger": false,
+    "description": "Deployment serving a static front-end bundle"
+  },
+  {
+    "query": "Set up the App Router layout and server components in our Next.js app",
+    "should_trigger": false,
+    "description": "App Router layout and server components"
+  }
+]
