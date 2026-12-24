@@ -1,0 +1,52 @@
+[
+  {
+    "query": "Record or class for this DTO and for the JPA entity behind it?",
+    "should_trigger": true,
+    "description": "Choosing record or class for a DTO and its entity"
+  },
+  {
+    "query": "Attiva i virtual thread nel servizio e dimmi cosa li blocca ancora",
+    "should_trigger": true,
+    "description": "Turning on virtual threads and what still blocks them"
+  },
+  {
+    "query": "Replace this ThreadLocal request context with something that works with virtual threads",
+    "should_trigger": true,
+    "description": "Replacing a ThreadLocal context for virtual threads"
+  },
+  {
+    "query": "Model these search results as a sealed interface with an exhaustive switch",
+    "should_trigger": true,
+    "description": "Search results as a sealed hierarchy with an exhaustive switch"
+  },
+  {
+    "query": "Modernizza questo codice Java 11 per Java 25",
+    "should_trigger": true,
+    "description": "Modernizing Java 11 code for Java 25"
+  },
+  {
+    "query": "Generate an Excel export of the orders with Apache POI",
+    "should_trigger": false,
+    "description": "Spreadsheet export with Apache POI"
+  },
+  {
+    "query": "Configura @ConfigurationProperties con validazione all'avvio",
+    "should_trigger": false,
+    "description": "Validated configuration properties at startup"
+  },
+  {
+    "query": "Convert this Java service to idiomatic Kotlin with coroutines",
+    "should_trigger": false,
+    "description": "Java service converted to Kotlin with coroutines"
+  },
+  {
+    "query": "Lombok @Data on this entity causes a StackOverflowError in toString",
+    "should_trigger": false,
+    "description": "Lombok-generated toString overflowing on an entity"
+  },
+  {
+    "query": "Rewrite this Python asyncio worker to use task groups",
+    "should_trigger": false,
+    "description": "Python worker moved to task groups"
+  }
+]

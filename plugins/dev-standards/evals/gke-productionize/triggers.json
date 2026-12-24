@@ -1,0 +1,52 @@
+[
+  {
+    "query": "Is this GKE workload ready for production? Check probes, resources, disruption budget and autoscaling",
+    "should_trigger": true,
+    "description": "Production readiness check of a GKE workload"
+  },
+  {
+    "query": "Prima del go live su GKE fammi una checklist di cosa manca a questo deployment",
+    "should_trigger": true,
+    "description": "Pre-go-live gap list for a GKE deployment"
+  },
+  {
+    "query": "Productionize this deployment: it runs in dev but nobody has looked at reliability or security yet",
+    "should_trigger": true,
+    "description": "Taking a dev deployment to production standards"
+  },
+  {
+    "query": "Review these manifests against GKE best practice before we promote them to PRD",
+    "should_trigger": true,
+    "description": "Best-practice review of manifests before promotion to production"
+  },
+  {
+    "query": "Cosa ci serve per far reggere al servizio un upgrade dei nodi senza downtime?",
+    "should_trigger": true,
+    "description": "Surviving node upgrades without downtime"
+  },
+  {
+    "query": "Scrivimi da zero Deployment e Service per questa immagine",
+    "should_trigger": false,
+    "description": "Deployment and Service written from scratch for an image"
+  },
+  {
+    "query": "Create a Helm chart for the service with templates for the ingress",
+    "should_trigger": false,
+    "description": "New Helm chart with an ingress template"
+  },
+  {
+    "query": "Set up keyless access from the pod to BigQuery",
+    "should_trigger": false,
+    "description": "Keyless access from a pod to BigQuery"
+  },
+  {
+    "query": "Tune the PostgreSQL indexes for the order search query",
+    "should_trigger": false,
+    "description": "Index tuning for a search query"
+  },
+  {
+    "query": "Dimensiona la quota e lo spike arrest sul proxy del gateway",
+    "should_trigger": false,
+    "description": "Quota and spike arrest sizing on a gateway proxy"
+  }
+]

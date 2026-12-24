@@ -1,0 +1,52 @@
+[
+  {
+    "query": "Review the security of this Spring Boot service before release: auth, authorization, input validation, secrets, headers",
+    "should_trigger": true,
+    "description": "Pre-release security review of a Spring Boot service"
+  },
+  {
+    "query": "Aggiungi l'autenticazione JWT come resource server OAuth2 alle API Spring",
+    "should_trigger": true,
+    "description": "JWT resource server authentication for Spring APIs"
+  },
+  {
+    "query": "Is every endpoint in this controller protected? Some look open",
+    "should_trigger": true,
+    "description": "Checking that every controller endpoint is protected"
+  },
+  {
+    "query": "Configura CORS e gli header di sicurezza nel servizio Spring Boot",
+    "should_trigger": true,
+    "description": "CORS and security headers in a Spring Boot service"
+  },
+  {
+    "query": "Move the database password out of application.yml and check we log no PII",
+    "should_trigger": true,
+    "description": "Secrets out of configuration and PII out of logs"
+  },
+  {
+    "query": "Migrate this service from Spring Boot 3.5 to 4",
+    "should_trigger": false,
+    "description": "Framework major-version migration of a service"
+  },
+  {
+    "query": "Metti una NetworkPolicy che isola il namespace del backend",
+    "should_trigger": false,
+    "description": "Network isolation of the backend namespace"
+  },
+  {
+    "query": "Which policies should the API gateway proxy run on each request?",
+    "should_trigger": false,
+    "description": "Per-request policies on a gateway proxy"
+  },
+  {
+    "query": "Record or class for this command object?",
+    "should_trigger": false,
+    "description": "Choosing between a record and a class for a command"
+  },
+  {
+    "query": "Scrivi i test di integrazione del repository con Testcontainers",
+    "should_trigger": false,
+    "description": "Repository integration tests with containers"
+  }
+]

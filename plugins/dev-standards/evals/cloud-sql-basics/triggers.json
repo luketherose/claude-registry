@@ -1,0 +1,52 @@
+[
+  {
+    "query": "Create a Cloud SQL for PostgreSQL instance with private IP, high availability and automated backups",
+    "should_trigger": true,
+    "description": "Managed PostgreSQL instance with private IP, HA and backups"
+  },
+  {
+    "query": "Come collego il servizio su GKE a Cloud SQL con l'Auth Proxy come sidecar?",
+    "should_trigger": true,
+    "description": "GKE service connected to Cloud SQL through the auth proxy sidecar"
+  },
+  {
+    "query": "Enable IAM database authentication on our Cloud SQL Postgres and use it from the app",
+    "should_trigger": true,
+    "description": "IAM database authentication on managed PostgreSQL"
+  },
+  {
+    "query": "Configura point-in-time recovery e una replica in un'altra regione per Cloud SQL",
+    "should_trigger": true,
+    "description": "Point-in-time recovery and a cross-region replica"
+  },
+  {
+    "query": "Write the Terraform for a Cloud SQL instance, its database and its users",
+    "should_trigger": true,
+    "description": "Terraform for a managed instance, database and users"
+  },
+  {
+    "query": "Which index should I add for this slow PostgreSQL query on orders by status and date?",
+    "should_trigger": false,
+    "description": "Index choice for a slow query by status and date"
+  },
+  {
+    "query": "Scrivi il changeset Liquibase che aggiunge la colonna customer_segment",
+    "should_trigger": false,
+    "description": "Changeset adding a column"
+  },
+  {
+    "query": "Fix the N+1 queries in this JPA repository",
+    "should_trigger": false,
+    "description": "N+1 queries in a JPA repository"
+  },
+  {
+    "query": "Bind the pod's Kubernetes service account to a Google service account",
+    "should_trigger": false,
+    "description": "Kubernetes to Google service account binding"
+  },
+  {
+    "query": "Design one schema per tenant in PostgreSQL and route connections by tenant",
+    "should_trigger": false,
+    "description": "Schema-per-tenant design and connection routing"
+  }
+]
